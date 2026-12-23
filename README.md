@@ -1,191 +1,221 @@
+<!--
+  ============================================================================
+  YUGAL — ANIMATED GITHUB PROFILE README
+  ============================================================================
+  HOW TO USE THIS ON YOUR GITHUB PROFILE (2 MINUTES):
+  1. Go to https://github.com/new
+  2. Name the repository EXACTLY: YugalOfficial  (same as your username)
+  3. Set visibility to Public, check "Add a README file", and click Create.
+  4. Replace the contents of that README.md with this entire file and commit!
+
+  OPTIONAL — ANIMATED CONTRIBUTION SNAKE:
+  To enable the moving contribution snake animation on your profile, add
+  .github/workflows/snake.yml using Platane/snk in the YugalOfficial repo,
+  then uncomment the snake <picture> block near the bottom of this README.
+  ============================================================================
+-->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0F172A,55:1E3A8A,100:6D28D9&text=Yugal&fontSize=64&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Software%20Engineer%20%E2%80%A2%20AI%20Products%20%E2%80%A2%20Full-Stack%20Development&descAlignY=60&descSize=18&animation=fadeIn" width="100%" alt="Yugal AI Software Engineer"/>
+<!-- Animated Wave Header -->
+<img
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0f0f,55:1c1210,100:f75c46&height=210&section=header&text=YUGAL&fontSize=76&fontColor=f3efeb&animation=fadeIn&fontAlignY=38&desc=AI%20Software%20Engineer%20%C2%B7%20Product%20Builder%20%C2%B7%20Full-Stack%20Developer&descAlignY=64&descSize=16&descColor=f75c46"
+  width="100%"
+  alt="Yugal — AI Software Engineer, Product Builder & Full-Stack Developer"
+/>
 
-<a href="https://readme-typing-svg.herokuapp.com">
-<img src="https://readme-typing-svg.herokuapp.com/?font=Inter&weight=600&size=22&duration=3200&pause=900&color=2563EB&center=true&vCenter=true&width=900&lines=Building+AI-powered+software+that+solves+real-world+problems;Generative+AI+%7C+LLMs+%7C+RAG+%7C+Full-Stack;AI+automation+%7C+Product+engineering+%7C+Problem+solving;Smart+India+Hackathon+Grand+Finalist" alt="Yugal animated profile"/>
+<!-- Animated Typing Tagline -->
+<a href="https://yugalofficial.github.io/My-Portfolio/">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=19&duration=3200&pause=900&color=F75C46&center=true&vCenter=true&width=760&height=44&lines=Engineering+RAG+Systems+%26+Grounded+LLM+Workflows;Smart+India+Hackathon+Grand+Finalist;B.Sc.+Computer+Science+%40+University+of+Delhi;Turning+Ideas+into+Fast%2C+Production-Ready+AI+Software;Open+to+Remote+AI+Engineering+%26+Product+Roles+(US%2FUK%2FIN)"
+    alt="Animated roles and engineering focus"
+  />
 </a>
 
-<br/>
+<br />
 
-<a href="https://www.linkedin.com/in/yugalofficial/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://techinsureainews.blogspot.com/"><img src="https://img.shields.io/badge/TechInsureAI-Read-111827?style=flat-square&logo=blogger&logoColor=white" alt="TechInsureAI"/></a>
-<a href="mailto:yugalofficial63@gmail.com"><img src="https://img.shields.io/badge/Email-Discuss%20a%20Project-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://github.com/YugalOfficial"><img src="https://img.shields.io/github/followers/YugalOfficial?style=flat-square&label=Followers&color=2563EB" alt="GitHub followers"/></a>
+<!-- Primary Action Badges -->
+<p align="center">
+  <a href="https://yugalofficial.github.io/My-Portfolio/">
+    <img src="https://img.shields.io/badge/LIVE%20PORTFOLIO-F75C46?style=for-the-badge&logo=vercel&logoColor=0F0F0F" alt="Live Portfolio" />
+  </a>
+  <a href="https://linkedin.com/in/yugalofficial">
+    <img src="https://img.shields.io/badge/LINKEDIN-171717?style=for-the-badge&logo=linkedin&logoColor=F75C46" alt="LinkedIn" />
+  </a>
+  <a href="mailto:yugalna28@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL%20ME-171717?style=for-the-badge&logo=gmail&logoColor=F75C46" alt="Email Yugal" />
+  </a>
+  <a href="https://yugalofficial.github.io/My-Portfolio/assets/aistudio/Yugal_Ai_Resume_ec81b4a5.pdf">
+    <img src="https://img.shields.io/badge/RESUME%20PDF-171717?style=for-the-badge&logo=readthedocs&logoColor=F3EFEB" alt="Download Resume PDF" />
+  </a>
+</p>
 
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=YugalOfficial&label=PROFILE%20VIEWS&style=flat-square&color=6D28D9" alt="Profile views"/>
+<!-- Profile Views & Availability -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=YugalOfficial&label=Profile%20Views&color=f75c46&style=flat-square&labelColor=171717" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/Location-New%20Delhi%2C%20India-171717?style=flat-square&labelColor=171717&color=F3EFEB" alt="Location: New Delhi, India" />
+  <img src="https://img.shields.io/badge/Availability-Remote%20Worldwide-F75C46?style=flat-square&labelColor=171717" alt="Available for Remote Worldwide" />
+</p>
 
 </div>
 
 ---
 
-## Yugal
+### `01` &nbsp; About Me
 
-**AI Software Engineer building practical AI-powered products and web solutions.**
+I am **Yugal**, a Computer Science graduate from the **University of Delhi** focused on building practical, production-ready AI software—combining **Large Language Models (LLMs)**, **Retrieval-Augmented Generation (RAG)**, **FastAPI backends**, and **modern React interfaces**.
 
-I work at the intersection of **AI, software engineering and product thinking** — turning real problems into useful applications, intelligent workflows and scalable web solutions.
-
-My current focus:
-
-`Generative AI` · `LLMs` · `RAG` · `AI Automation` · `Python` · `FastAPI` · `React` · `Firebase`
-
-> **Understand the problem → choose the right technology → build → test → improve.**
+- **Building:** Citation-grounded AI assistants, automated operational workflows, and zero-ops serverless MVPs.
+- **Recognized:** **Smart India Hackathon (SIH) Grand Finalist** & **3rd Position** at Shivaji College Internal Hackathon.
+- **Security-Minded:** **200+ hours** of hands-on ethical hacking & penetration testing labs at **C-DAC (Cyber Gyan)**.
+- **Outcome-Driven:** Drove **110+ verified enrollments** and **₹4.1L+ attributed revenue** as a **Physics Wallah Campus Ambassador**.
+- **Open To:** Remote full-time roles, internships, and lean freelance AI product builds across the **US, UK, Europe, and India**.
 
 ---
 
-## Selected Work
+### `02` &nbsp; Featured Engineering Builds
 
-### 🏆 AI-Powered Environmental Intelligence
-**Smart India Hackathon — Grand Finalist**
-
-AI-powered environmental analytics platform built to identify pollution sources across Delhi-NCR monitoring stations and generate actionable recommendations.
-
-`Python` `FastAPI` `Google Gemini` `REST APIs` `Bootstrap` `Chart.js`
-
-### 🩺 MediChat
-**Medical Knowledge Assistant**
-
-RAG-based application for grounded medical-document question answering with semantic retrieval, vector search, response validation and page-level citations.
-
-`Python` `LangChain` `FAISS` `Hugging Face` `Streamlit` `LLMs`
-
-### 🎓 Campus Connect
-**AI-Powered Campus Event & Management Platform**
-
-Full-stack platform for registrations, announcements, authentication and student engagement. Secured **3rd Position** in the Shivaji College Internal Hackathon.
-
-`React` `TypeScript` `Firebase` `Firestore` `Tailwind CSS`
-
-### 🏥 Smart Hospital Bed Tracker
-
-Lightweight healthcare platform for finding nearby hospitals and viewing dynamic bed availability using APIs, Google Sheets and location services.
-
-`JavaScript` `Google Apps Script` `Google Sheets` `Google Maps`
+| Project | What It Does | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **Environmental Intelligence Platform**<br><sub>Smart India Hackathon Grand Finalist</sub> | Multi-station Delhi-NCR air quality analytics and Gemini-powered pollution source attribution with structured policy briefs. | `Python` `FastAPI` `Gemini API` `Chart.js` `Render` | [Source & Policy](https://github.com/yugalshivaji/Source-Policy-Engine) · [AQI Forecasting](https://github.com/yugalshivaji/AQI-Forecasting) |
+| **MediChat — Medical RAG Assistant**<br><sub>Citation-Grounded Document AI</sub> | Ingests medical PDFs with semantic chunking, FAISS vector search, and Groq Llama 3.1 answers citing exact page numbers. | `Python` `LangChain` `FAISS` `HuggingFace` `Streamlit` | [GitHub Repo](https://github.com/yugalofficial/Medical-Chatbot) · [Case Study](https://yugalofficial.github.io/My-Portfolio/#work/medichat-rag-assistant) |
+| **Campus Connect**<br><sub>3rd Place · Shivaji College Hackathon</sub> | Real-time university event registrations, Firebase Auth, and live Firestore announcements built as a clean, responsive MVP. | `React` `TypeScript` `Firebase` `Tailwind CSS` | [GitHub Repo](https://github.com/yugalshivaji/Campus-Connect-V2) · [Case Study](https://yugalofficial.github.io/My-Portfolio/#work/campus-connect-platform) |
+| **Smart Hospital Bed Tracker**<br><sub>Zero-Cost Serverless Civic Utility</sub> | Location-aware hospital search and managed bed availability using Google Maps, Geolocation, and Apps Script + Sheets REST APIs. | `JavaScript` `Apps Script` `Google Sheets` `Maps API` | [GitHub Repo](https://github.com/yugalshivaji/hospitals) · [Case Study](https://yugalofficial.github.io/My-Portfolio/#work/smart-hospital-bed-tracker) |
 
 ---
 
-## What I Build
+### `03` &nbsp; Technical Stack
 
-**AI Products**  
-LLM applications • RAG systems • semantic search • AI integrations • intelligent assistants
+**AI, LLMs & Retrieval**
+<p>
+  <img src="https://img.shields.io/badge/Google%20Gemini-171717?style=for-the-badge&logo=googlegemini&logoColor=F75C46" alt="Google Gemini" />
+  <img src="https://img.shields.io/badge/LangChain-171717?style=for-the-badge&logo=langchain&logoColor=F3EFEB" alt="LangChain" />
+  <img src="https://img.shields.io/badge/FAISS%20Vector%20Search-171717?style=for-the-badge&logoColor=F75C46" alt="FAISS" />
+  <img src="https://img.shields.io/badge/HuggingFace-171717?style=for-the-badge&logo=huggingface&logoColor=F75C46" alt="HuggingFace" />
+  <img src="https://img.shields.io/badge/RAG%20Pipelines-F75C46?style=for-the-badge&logoColor=0F0F0F" alt="RAG Pipelines" />
+  <img src="https://img.shields.io/badge/Prompt%20Engineering-171717?style=for-the-badge&logoColor=F3EFEB" alt="Prompt Engineering" />
+</p>
 
-**Software**  
-REST APIs • full-stack web applications • backend services • Firebase applications • data-driven dashboards
+**Languages & Backend**
+<p>
+  <img src="https://img.shields.io/badge/Python-171717?style=for-the-badge&logo=python&logoColor=F75C46" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-171717?style=for-the-badge&logo=typescript&logoColor=F3EFEB" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-171717?style=for-the-badge&logo=javascript&logoColor=F75C46" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/C%2B%2B-171717?style=for-the-badge&logo=cplusplus&logoColor=F3EFEB" alt="C++" />
+  <img src="https://img.shields.io/badge/SQL-171717?style=for-the-badge&logo=postgresql&logoColor=F75C46" alt="SQL" />
+  <img src="https://img.shields.io/badge/FastAPI-171717?style=for-the-badge&logo=fastapi&logoColor=F75C46" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Google%20Apps%20Script-171717?style=for-the-badge&logo=googleappsscript&logoColor=F3EFEB" alt="Google Apps Script" />
+</p>
 
-**Automation**  
-AI-assisted workflows • operational automation • research workflows • productivity systems
-
-**Product Thinking**  
-Problem discovery • rapid prototyping • iteration • usability • practical implementation
+**Frontend, Cloud & Tools**
+<p>
+  <img src="https://img.shields.io/badge/React-171717?style=for-the-badge&logo=react&logoColor=F75C46" alt="React" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-171717?style=for-the-badge&logo=tailwindcss&logoColor=F3EFEB" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Streamlit-171717?style=for-the-badge&logo=streamlit&logoColor=F75C46" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/Firebase-171717?style=for-the-badge&logo=firebase&logoColor=F75C46" alt="Firebase" />
+  <img src="https://img.shields.io/badge/Render-171717?style=for-the-badge&logo=render&logoColor=F3EFEB" alt="Render" />
+  <img src="https://img.shields.io/badge/GitHub%20Pages-171717?style=for-the-badge&logo=githubpages&logoColor=F3EFEB" alt="GitHub Pages" />
+  <img src="https://img.shields.io/badge/Git-171717?style=for-the-badge&logo=git&logoColor=F75C46" alt="Git" />
+</p>
 
 ---
 
-## Stack
+### `04` &nbsp; Highlights & Verified Credentials
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,cpp,js,ts,react,tailwind,firebase,fastapi,git,github,vscode" alt="Yugal technology stack"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Generative%20AI-111827?style=flat-square" alt="Generative AI"/>
-<img src="https://img.shields.io/badge/LLMs-1D4ED8?style=flat-square" alt="LLMs"/>
-<img src="https://img.shields.io/badge/RAG-6D28D9?style=flat-square" alt="RAG"/>
-<img src="https://img.shields.io/badge/LangChain-16A34A?style=flat-square" alt="LangChain"/>
-<img src="https://img.shields.io/badge/FAISS-2563EB?style=flat-square" alt="FAISS"/>
-<img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=flat-square" alt="Google Gemini"/>
-<img src="https://img.shields.io/badge/SQL-0F172A?style=flat-square" alt="SQL"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman"/>
+| Metric | Highlight |
+| :---: | :--- |
+| **`200+`** | Hours in **C-DAC (Cyber Gyan)** ethical hacking & penetration testing labs |
+| **`110+`** | Verified student enrollments driven as **Physics Wallah Campus Ambassador** |
+| **`₹4.1L+`** | Attributed revenue generated through structured digital outreach campaigns |
+| **`7.284`** | **B.Sc. Computer Science** CGPA · **University of Delhi** (2022–2026) |
 
 </div>
 
----
+<details>
+<summary><b>View Certifications & Leadership (Click to Expand)</b></summary>
+<br />
 
-## Experience & Leadership
+- **ISRO GNSS Certification** — Global Navigation Satellite System Exam (Grade **B+**)
+- **Google AI Essentials** — Coursera (Google)
+- **Google Prompting Essentials** — Coursera (Google)
+- **Artificial Intelligence: Navigating Regulations & Standards** — Infosys Springboard
+- **What Is Generative AI?** — LinkedIn Learning
+- **Microsoft Azure Fundamentals Cloud Skills Challenge** — Microsoft
+- **LaTeX for Academic Writing** — University of Delhi
+- **Secretary — WEBSTERS (Computer Science Society)**, Shivaji College, University of Delhi (Sep 2024 – May 2025)
 
-**PhysicsWallah — Campus Ambassador**  
-Digital outreach, learner engagement and campaign analysis. Contributed to **110+ verified enrollments** and **₹4.1 lakh+ attributed revenue**.
-
-**C-DAC — Cybersecurity Intern**  
-200+ hours of structured practical learning in vulnerability assessment, security analysis, Linux/Windows security and documentation.
-
-**WEBSTERS — Secretary, Computer Science Society**  
-Coordinated technical events, workshops, hackathons, faculty communication and student teams.
-
-**TechInsureAI — Technology Content Creator / Blogger**  
-Exploring and communicating technology, AI and emerging digital trends.
-
----
-
-## Learning
-
-**Google AI Essentials** · **Google Prompting Essentials**  
-Generative AI • AI literacy • prompt engineering • responsible AI • AI productivity
-
-**Additional:** Microsoft Azure Fundamentals · Postman API Fundamentals · Cognizant AI Job Simulation · Tata Data Visualisation Job Simulation · Excel Skills Job Simulation · AI Regulations & Standards · ISRO GNSS Certification
+</details>
 
 ---
 
-## GitHub Activity
+### `05` &nbsp; Live GitHub Activity
 
 <div align="center">
-
-<a href="https://github.com/YugalOfficial">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YugalOfficial&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true&theme=transparent&title_color=1D4ED8&icon_color=6D28D9&text_color=334155" alt="Yugal GitHub statistics"/>
-</a>
-<a href="https://github.com/YugalOfficial">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YugalOfficial&layout=compact&hide_border=true&langs_count=8&theme=transparent&title_color=1D4ED8&text_color=334155" alt="Yugal top programming languages"/>
-</a>
-
-<br/><br/>
-
-<a href="https://github.com/YugalOfficial">
-<img src="https://streak-stats.demolab.com?user=YugalOfficial&hide_border=true&background=transparent&ring=1D4ED8&fire=6D28D9&currStreakLabel=1D4ED8&sideLabels=334155&dates=64748B" alt="Yugal GitHub contribution streak"/>
-</a>
-
+  <img
+    height="168"
+    src="https://github-readme-stats.vercel.app/api?username=YugalOfficial&show_icons=true&hide_border=false&bg_color=0f0f0f&title_color=f75c46&icon_color=f75c46&text_color=f3efeb&border_color=292929&border_radius=6"
+    alt="Yugal GitHub Stats"
+  />
+  <img
+    height="168"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=YugalOfficial&layout=compact&langs_count=8&hide_border=false&bg_color=0f0f0f&title_color=f75c46&text_color=f3efeb&border_color=292929&border_radius=6"
+    alt="Yugal Top Languages"
+  />
 </div>
 
+<div align="center">
+  <br />
+  <img
+    src="https://streak-stats.demolab.com?user=YugalOfficial&theme=dark&background=0F0F0F&border=292929&stroke=292929&ring=F75C46&fire=F75C46&currStreakNum=F3EFEB&sideNums=F3EFEB&currStreakLabel=F75C46&sideLabels=F75C46&dates=96918D&border_radius=6"
+    alt="Yugal GitHub Streak Stats"
+  />
+</div>
+
+<div align="center">
+  <br />
+  <img
+    width="100%"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=YugalOfficial&bg_color=0f0f0f&color=f3efeb&line=f75c46&point=f3efeb&area=true&area_color=f75c46&hide_border=false&custom_title=Contribution%20Activity"
+    alt="Yugal Contribution Activity Graph"
+  />
+</div>
+
+<!--
+  OPTIONAL ANIMATED SNAKE (uncomment after adding Platane/snk workflow to YugalOfficial/YugalOfficial):
+
+  <div align="center">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YugalOfficial/YugalOfficial/output/github-contribution-grid-snake-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YugalOfficial/YugalOfficial/output/github-contribution-grid-snake.svg" />
+      <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/YugalOfficial/YugalOfficial/output/github-contribution-grid-snake-dark.svg" />
+    </picture>
+  </div>
+-->
+
 ---
-
-## Recent Writing
-
-<!-- BLOG-POST-LIST:START -->
-<!-- BLOG-POST-LIST:END -->
-
-*My latest technology and AI writing can be found on [TechInsureAI](https://techinsureainews.blogspot.com/).*
-
----
-
-## A Few Things I Care About
-
-- Build for the **problem**, not the hype.
-- Keep AI useful, measurable and responsible.
-- Prefer simple systems that can evolve.
-- Learn by building and testing.
-- Turn good ideas into working software.
-
----
-
-## Let's Build
-
-I'm open to conversations around **AI products, software engineering, AI automation, technical collaboration and early-stage product ideas**.
-
-If you're a **founder, CEO, recruiter, engineer or builder** working on an interesting problem, I'd be happy to connect.
 
 <div align="center">
 
-<a href="mailto:yugalofficial63@gmail.com"><img src="https://img.shields.io/badge/Discuss%20a%20Project-yugalofficial63%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Discuss a project by email"/></a>
+### Let's Build Something Real
 
-<br/><br/>
+Available for **remote AI engineering roles, internships, and custom MVP builds** across **US, UK, Europe & India**.
 
-<a href="https://www.linkedin.com/in/yugalofficial/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
-<a href="https://github.com/YugalOfficial"><img src="https://img.shields.io/badge/GitHub-Explore-111827?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub"/></a>
+<a href="mailto:yugalna28@gmail.com?subject=Project%20or%20Role%20Enquiry%20%E2%80%94%20Yugal">
+  <img src="https://img.shields.io/badge/yugalna28%40gmail.com-F75C46?style=for-the-badge&logo=gmail&logoColor=0F0F0F" alt="Email yugalna28@gmail.com" />
+</a>
+<a href="https://yugalofficial.github.io/My-Portfolio/">
+  <img src="https://img.shields.io/badge/Explore%20Full%20Portfolio-171717?style=for-the-badge&logo=safari&logoColor=F75C46" alt="Explore Portfolio" />
+</a>
 
-<br/><br/>
+<!-- Animated Wave Footer -->
+<img
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:f75c46,45:1c1210,100:0f0f0f&height=115&section=footer"
+  width="100%"
+  alt="Animated footer wave"
+/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:6D28D9,50:1D4ED8,100:0F172A" width="100%" alt="Footer"/>
+<sub>“AI is only useful when it solves a grounded operational problem—clearly architected, honestly scoped, and shipped into real hands.”</sub>
 
 </div>
